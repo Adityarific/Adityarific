@@ -245,7 +245,8 @@ def stats_lines(v: dict):
 
 def neofetch_svg(v: dict, theme: str) -> str:
     p = PALETTES[theme]
-    art = (ASSETS / "ascii.txt").read_text().rstrip("\n").split("\n")
+    art_file = ASSETS / "ascii.txt"   # optional ASCII art for the left column
+    art = art_file.read_text().rstrip("\n").split("\n") if art_file.exists() else []
     fs, lh, cw = 14, 19, 8.43         # font size, line height, approx char width
     rows = []
     stats = iter(stats_lines(v))
@@ -258,8 +259,8 @@ def neofetch_svg(v: dict, theme: str) -> str:
             rows.append(next(stats))
         else:
             rows.append(kv_line(item[0], item[1].format(**v)))
-    art_w = max(len(l) for l in art) * cw
-    x_art, x_txt, y0 = 24, 24 + art_w + 28, 34
+    art_w = max((len(l) for l in art), default=0) * cw
+    x_art, x_txt, y0 = 24, 24 + (art_w + 28 if art else 0), 34
     n = max(len(art), len(rows))
     W = int(x_txt + CARD_COLS * cw + 24)
     H = int(y0 + n * lh + 10)
@@ -273,11 +274,12 @@ def neofetch_svg(v: dict, theme: str) -> str:
         "@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1.1s steps(1) infinite}"
         "</style>",
         f'<rect width="{W}" height="{H}" rx="14" fill="{p["panel"]}" stroke="{p["border"]}"/>',
-        f'<text class="art" x="{x_art}" y="{art_top}" xml:space="preserve">',
     ]
-    for i, line in enumerate(art):
-        out.append(f'<tspan x="{x_art}" dy="{0 if i == 0 else lh}">{escape(line) or " "}</tspan>')
-    out.append("</text>")
+    if art:
+        out.append(f'<text class="art" x="{x_art}" y="{art_top}" xml:space="preserve">')
+        for i, line in enumerate(art):
+            out.append(f'<tspan x="{x_art}" dy="{0 if i == 0 else lh}">{escape(line) or " "}</tspan>')
+        out.append("</text>")
     for i, row in enumerate(rows):
         y = y0 + i * lh
         spans = "".join(f'<tspan class="{c}">{escape(t)}</tspan>' for t, c in row)

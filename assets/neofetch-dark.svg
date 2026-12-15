@@ -1,57 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1003" height="557" viewBox="0 0 1003 557" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono','DejaVu Sans Mono',Menlo,monospace" font-size="14px">
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="500" viewBox="0 0 570 500" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono','DejaVu Sans Mono',Menlo,monospace" font-size="14px">
 <style>.key{fill:#A3E635}.head{fill:#FB923C;font-weight:700}.text{fill:#C9D1D9}.dots{fill:#4B5563}.art{fill:#C9D1D9}@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1.1s steps(1) infinite}</style>
-<rect width="1003" height="557" rx="14" fill="#161B22" stroke="#30363D"/>
-<text class="art" x="24" y="34" xml:space="preserve">
-<tspan x="24" dy="0">                   :::;;i;</tspan>
-<tspan x="24" dy="19">               :;::,,:;;iffLfi</tspan>
-<tspan x="24" dy="19">             t;:,,,.....,.,;111;</tspan>
-<tspan x="24" dy="19">            ft,,.,,,:;;iiii;:i1t1</tspan>
-<tspan x="24" dy="19">             t.,:;ii11tttfCCCft;i:</tspan>
-<tspan x="24" dy="19">            ;::;;;i111ttffLCCCCt;i</tspan>
-<tspan x="24" dy="19">            i,ii;;i1t1ttfLCCCCCLii</tspan>
-<tspan x="24" dy="19">            ;;ti;;;i111111tfCCCL1;</tspan>
-<tspan x="24" dy="19">             it11iiii;i1111LLL0L1</tspan>
-<tspan x="24" dy="19">             1fi1;iiiLLC1;;1ffCGLi</tspan>
-<tspan x="24" dy="19">            ifL;;;;i1fLLGt11fLGCCt</tspan>
-<tspan x="24" dy="19">             tCft11tftLCGCLfLGGCL</tspan>
-<tspan x="24" dy="19">             1ft1ii;ii1tff11tffCC</tspan>
-<tspan x="24" dy="19">              tt1i::::iit1ifttL1</tspan>
-<tspan x="24" dy="19">               f11;:;;1tff1fttf</tspan>
-<tspan x="24" dy="19">                t1i;;::;1ttftf</tspan>
-<tspan x="24" dy="19">                 1ii;:;1ttfttLt</tspan>
-<tspan x="24" dy="19">                 i1i;,,,;11tfC00</tspan>
-<tspan x="24" dy="19">                 iii1;:;1t1tf888G</tspan>
-<tspan x="24" dy="19">                Li,:;;;;11it888880f</tspan>
-<tspan x="24" dy="19">              fCLL:::;;;;;L8888880888Ct</tspan>
-<tspan x="24" dy="19">          1LLLCLf0f::;;;tCLLG888808800880L</tspan>
-<tspan x="24" dy="19">       tCGLffCf11fCf;i;CCLttttL0008800088888L</tspan>
-<tspan x="24" dy="19">    fGCCCLLffffftftG0tiGCffffLLG008000088008880</tspan>
-<tspan x="24" dy="19">   CGCCCLLLfLLLffffLfCGGLLCCGGGG0080G0G000080808</tspan>
-<tspan x="24" dy="19">  fGCGCCLLLLLLLLLLLLC0GGCCGGGGGGG00G00CGG0000000</tspan>
-<tspan x="24" dy="19">  GGCGGCCCCCCCCCCGCC0800GG0GG000000000GG000G0008</tspan>
-</text>
-<text x="456.64" y="34" xml:space="preserve"><tspan class="head">aditya@gupta</tspan><tspan class="key cursor">▌</tspan><tspan class="dots"> ————————————————————————————————————————————-—-</tspan></text>
-<text x="456.64" y="53" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="text">: </tspan><tspan class="dots">................................. </tspan><tspan class="text">Arch Linux, Windows 11</tspan></text>
-<text x="456.64" y="72" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">: </tspan><tspan class="dots">............... </tspan><tspan class="text">1 year, 11 months, 11 days on GitHub</tspan></text>
-<text x="456.64" y="91" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Host</tspan><tspan class="text">: </tspan><tspan class="dots">...................... </tspan><tspan class="text">PSIT Kanpur · B.Tech CSE (AIML)</tspan></text>
-<text x="456.64" y="110" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan><tspan class="text">: </tspan><tspan class="dots">.......................... </tspan><tspan class="text">RAG &amp; Agentic AI Engineer</tspan></text>
-<text x="456.64" y="129" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan><tspan class="text">: </tspan><tspan class="dots">.................................. </tspan><tspan class="text">VS Code, Claude Code</tspan></text>
-<text x="456.64" y="148" xml:space="preserve"><tspan class="dots">.</tspan></text>
-<text x="456.64" y="167" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="text">: </tspan><tspan class="dots">............. </tspan><tspan class="text">Python, C++, JavaScript</tspan></text>
-<text x="456.64" y="186" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.AI</tspan><tspan class="text">: </tspan><tspan class="dots">........... </tspan><tspan class="text">LangChain, LangGraph, MCP, PyTorch</tspan></text>
-<text x="456.64" y="205" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Data</tspan><tspan class="text">: </tspan><tspan class="dots">............ </tspan><tspan class="text">Neo4j, ChromaDB, Qdrant, Pandas</tspan></text>
-<text x="456.64" y="224" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">: </tspan><tspan class="dots">............................. </tspan><tspan class="text">English, Hindi</tspan></text>
-<text x="456.64" y="243" xml:space="preserve"><tspan class="dots">.</tspan></text>
-<text x="456.64" y="262" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Building.Now</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="text">CodeAtlas (LangGraph + MCP + Neo4j)</tspan></text>
-<text x="456.64" y="281" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Achievements</tspan><tspan class="text">: </tspan><tspan class="dots">.... </tspan><tspan class="text">Google Arcade top tier, Pro-Tech finalist</tspan></text>
-<text x="456.64" y="300" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LeetCode</tspan><tspan class="text">: </tspan><tspan class="dots">....................... </tspan><tspan class="text">230+ solved · Knight badge</tspan></text>
-<text x="456.64" y="319" xml:space="preserve"><tspan class="text">- </tspan><tspan class="head">Contact</tspan><tspan class="dots"> ————————————————————————————————————————————————-—-</tspan></text>
-<text x="456.64" y="338" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Email.Personal</tspan><tspan class="text">: </tspan><tspan class="dots">................ </tspan><tspan class="text">adityagupta250406@gmail.com</tspan></text>
-<text x="456.64" y="357" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="text">: </tspan><tspan class="dots">.................................. </tspan><tspan class="text">aditya-gupta-cs</tspan></text>
-<text x="456.64" y="376" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LeetCode</tspan><tspan class="text">: </tspan><tspan class="dots">..................................... </tspan><tspan class="text">Aditya250406</tspan></text>
-<text x="456.64" y="395" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Portfolio</tspan><tspan class="text">: </tspan><tspan class="dots">........................... </tspan><tspan class="text">adityarific.github.io</tspan></text>
-<text x="456.64" y="414" xml:space="preserve"><tspan class="text">- </tspan><tspan class="head">GitHub Stats</tspan><tspan class="dots"> ———————————————————————————————————————————-—-</tspan></text>
-<text x="456.64" y="433" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="text">: </tspan><tspan class="dots">........................ </tspan><tspan class="text">18</tspan><tspan class="text"> | </tspan><tspan class="key">Stars</tspan><tspan class="text">: </tspan><tspan class="dots">.............. </tspan><tspan class="text">1</tspan></text>
-<text x="456.64" y="452" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan><tspan class="text">: </tspan><tspan class="dots">..................... </tspan><tspan class="text">169</tspan><tspan class="text"> | </tspan><tspan class="key">Followers</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="text">4</tspan></text>
-<text x="456.64" y="471" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Contributions (1y)</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="text">177</tspan><tspan class="text"> | </tspan><tspan class="key">Best streak</tspan><tspan class="text">: </tspan><tspan class="dots">...... </tspan><tspan class="text">16d</tspan></text>
+<rect width="570" height="500" rx="14" fill="#161B22" stroke="#30363D"/>
+<text x="24" y="34" xml:space="preserve"><tspan class="head">aditya@gupta</tspan><tspan class="key cursor">▌</tspan><tspan class="dots"> ————————————————————————————————————————————-—-</tspan></text>
+<text x="24" y="53" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="text">: </tspan><tspan class="dots">................................. </tspan><tspan class="text">Arch Linux, Windows 11</tspan></text>
+<text x="24" y="72" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">: </tspan><tspan class="dots">............... </tspan><tspan class="text">1 year, 11 months, 11 days on GitHub</tspan></text>
+<text x="24" y="91" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Host</tspan><tspan class="text">: </tspan><tspan class="dots">...................... </tspan><tspan class="text">PSIT Kanpur · B.Tech CSE (AIML)</tspan></text>
+<text x="24" y="110" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan><tspan class="text">: </tspan><tspan class="dots">.......................... </tspan><tspan class="text">RAG &amp; Agentic AI Engineer</tspan></text>
+<text x="24" y="129" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">IDE</tspan><tspan class="text">: </tspan><tspan class="dots">.................................. </tspan><tspan class="text">VS Code, Claude Code</tspan></text>
+<text x="24" y="148" xml:space="preserve"><tspan class="dots">.</tspan></text>
+<text x="24" y="167" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="text">: </tspan><tspan class="dots">............. </tspan><tspan class="text">Python, C++, JavaScript</tspan></text>
+<text x="24" y="186" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.AI</tspan><tspan class="text">: </tspan><tspan class="dots">........... </tspan><tspan class="text">LangChain, LangGraph, MCP, PyTorch</tspan></text>
+<text x="24" y="205" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Data</tspan><tspan class="text">: </tspan><tspan class="dots">............ </tspan><tspan class="text">Neo4j, ChromaDB, Qdrant, Pandas</tspan></text>
+<text x="24" y="224" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">: </tspan><tspan class="dots">............................. </tspan><tspan class="text">English, Hindi</tspan></text>
+<text x="24" y="243" xml:space="preserve"><tspan class="dots">.</tspan></text>
+<text x="24" y="262" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Building.Now</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="text">CodeAtlas (LangGraph + MCP + Neo4j)</tspan></text>
+<text x="24" y="281" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Achievements</tspan><tspan class="text">: </tspan><tspan class="dots">.... </tspan><tspan class="text">Google Arcade top tier, Pro-Tech finalist</tspan></text>
+<text x="24" y="300" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LeetCode</tspan><tspan class="text">: </tspan><tspan class="dots">....................... </tspan><tspan class="text">230+ solved · Knight badge</tspan></text>
+<text x="24" y="319" xml:space="preserve"><tspan class="text">- </tspan><tspan class="head">Contact</tspan><tspan class="dots"> ————————————————————————————————————————————————-—-</tspan></text>
+<text x="24" y="338" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Email.Personal</tspan><tspan class="text">: </tspan><tspan class="dots">................ </tspan><tspan class="text">adityagupta250406@gmail.com</tspan></text>
+<text x="24" y="357" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="text">: </tspan><tspan class="dots">.................................. </tspan><tspan class="text">aditya-gupta-cs</tspan></text>
+<text x="24" y="376" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">LeetCode</tspan><tspan class="text">: </tspan><tspan class="dots">..................................... </tspan><tspan class="text">Aditya250406</tspan></text>
+<text x="24" y="395" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Portfolio</tspan><tspan class="text">: </tspan><tspan class="dots">........................... </tspan><tspan class="text">adityarific.github.io</tspan></text>
+<text x="24" y="414" xml:space="preserve"><tspan class="text">- </tspan><tspan class="head">GitHub Stats</tspan><tspan class="dots"> ———————————————————————————————————————————-—-</tspan></text>
+<text x="24" y="433" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="text">: </tspan><tspan class="dots">........................ </tspan><tspan class="text">18</tspan><tspan class="text"> | </tspan><tspan class="key">Stars</tspan><tspan class="text">: </tspan><tspan class="dots">.............. </tspan><tspan class="text">1</tspan></text>
+<text x="24" y="452" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan><tspan class="text">: </tspan><tspan class="dots">..................... </tspan><tspan class="text">169</tspan><tspan class="text"> | </tspan><tspan class="key">Followers</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="text">4</tspan></text>
+<text x="24" y="471" xml:space="preserve"><tspan class="dots">. </tspan><tspan class="key">Contributions (1y)</tspan><tspan class="text">: </tspan><tspan class="dots">.......... </tspan><tspan class="text">177</tspan><tspan class="text"> | </tspan><tspan class="key">Best streak</tspan><tspan class="text">: </tspan><tspan class="dots">...... </tspan><tspan class="text">16d</tspan></text>
 </svg>

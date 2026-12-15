@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/banner.png" width="100%" alt="Pixel banner: two neural networks reaching toward a terminal that reads whoami: aditya"/>
-</p>
-
 <h1 align="center">Hi 👋, I'm Aditya Gupta</h1>
 <h3 align="center">RAG &amp; Agentic AI Engineer</h3>
 
@@ -13,14 +9,20 @@
 
 <p align="center">Building retrieval-augmented and agentic AI systems that reason over real data, with a human in the loop.</p>
 
+<p align="center">
+  <a href="https://adityarific.github.io/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_Visit_my_portfolio-adityarific.github.io-A3E635?style=for-the-badge&labelColor=0D1117" alt="Visit my portfolio: adityarific.github.io"/></a>
+</p>
+
 <br/>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="assets/neofetch-light.svg"/>
-    <img src="assets/neofetch-dark.svg" width="100%" alt="aditya@gupta: neofetch-style profile card with an ASCII portrait"/>
-  </picture>
+  <a href="https://adityarific.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="assets/neofetch-light.svg"/>
+      <img src="assets/neofetch-dark.svg" alt="aditya@gupta: neofetch-style profile card"/>
+    </picture>
+  </a>
 </p>
 
 ---
