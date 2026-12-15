@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500"
+ font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="900" height="500" rx="14" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#4D7C0F">Aditya Gupta</text>
+<text x="42" y="94" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">◷</tspan>  Joined GitHub </text>
+<text x="42" y="124" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">⚇</tspan>  Followed by … users</text>
+
+<text x="560" y="94" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">⇪</tspan>  Contributed to … repositories</text>
+<text x="42" y="176" font-size="20" fill="#4D7C0F" font-weight="600"><tspan fill="#4D7C0F">▦</tspan>  Contributions calendar</text>
+<g></g>
+<text x="560" y="196" font-size="20" fill="#4D7C0F" font-weight="600"><tspan fill="#4D7C0F">▥</tspan>  Commit streaks</text>
+<text x="560" y="228" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">♨</tspan>  Current streak 0 days</text>
+<text x="560" y="256" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">✶</tspan>  Best streak 0 days</text>
+<text x="560" y="306" font-size="20" fill="#4D7C0F" font-weight="600"><tspan fill="#4D7C0F">◦</tspan>  Contributions per day</text>
+<text x="560" y="338" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">⇡</tspan>  Highest in a day at 0</text>
+<text x="560" y="366" font-size="17" fill="#57606A" font-weight="400"><tspan fill="#4D7C0F">≑</tspan>  Average per active day at ~0</text>
+<text x="42" y="476" font-size="19" fill="#4D7C0F" font-weight="600"><tspan fill="#4D7C0F">⟨⟩</tspan>  … Languages · … contributions in the last year</text>
+</svg>
