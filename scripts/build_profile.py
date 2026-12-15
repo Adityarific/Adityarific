@@ -237,7 +237,7 @@ def stats_lines(v: dict):
         return left + [(" | ", "text"), (k2, "key"), (": ", "text"), ("." * max(1, dots) + " ", "dots"),
                        (str(v2), "text")]
     return [
-        pair("Repos", f"{v['repos']} {{Contributed: {v['contributed']}}}", "Stars", v["stars"], 36),
+        pair("Repos", f"{v['repos']} {{Contributed: {v['contributed']}}}" if v["contributed"] else v["repos"], "Stars", v["stars"], 36),
         pair("Commits", v["commits"], "Followers", v["followers"], 36),
         pair("Contributions (1y)", v["year"], "Best streak", f"{v['best']}d", 36),
     ]
@@ -356,7 +356,7 @@ def isocal_svg(v: dict, theme: str) -> str:
 {stat(42, 94, "◷", f"Joined GitHub {v['joined']}")}
 {stat(42, 124, "⚇", f"Followed by {v['followers']} users")}
 {''.join(strip)}
-{stat(560, 94, "⇪", f"Contributed to {v['contributed']} repositories")}
+{stat(560, 94, "⇪", f"Contributed to {v['contributed']} repositories" if v['contributed'] else f"Building in {v['repos']} public repositories")}
 {stat(42, 176, "▦", "Contributions calendar", acc, 20, 600)}
 <g>{body}</g>
 {stat(560, 196, "▥", "Commit streaks", acc, 20, 600)}
